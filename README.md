@@ -11,27 +11,27 @@
 
 ## Database Structure
 
-- # Students Table
+- ### Students Table
   
-- ○ StudentID(INT, Primary Key, Auto-increment)
-- ○ FirstName(NVARCHAR(50), NOT NULL)
-- ○ LastName(NVARCHAR(50), NOT NULL)
-- ○ Email(NVARCHAR(100), NOT NULL)
+- StudentID(INT, Primary Key, Auto-increment)
+- FirstName(NVARCHAR(50), NOT NULL)
+- LastName(NVARCHAR(50), NOT NULL)
+- Email(NVARCHAR(100), NOT NULL)
 
   
-- # Courses Table
+- ### Courses Table
   
-- ○ CourseID(INT, Primary Key, Auto-increment)
-- ○ CourseName(NVARCHAR(100), NOT NULL)
-- ○ Credits(INT, NOT NULL)
+- CourseID(INT, Primary Key, Auto-increment)
+- CourseName(NVARCHAR(100), NOT NULL)
+- Credits(INT, NOT NULL)
 
   
-- # Enrollments Table
+- ### Enrollments Table
 
-- ○ EnrollmentID (INT, Primary Key, Auto-increment)
-- ○ StudentID(INT, Foreign Key referencing Students)
-- ○ CourseID(INT, Foreign Key referencing Courses)
-- ○ EnrollmentDate (DATE)
+- EnrollmentID (INT, Primary Key, Auto-increment)
+- StudentID(INT, Foreign Key referencing Students)
+- CourseID(INT, Foreign Key referencing Courses)
+- EnrollmentDate (DATE)
 
 ## Key Concepts Used
 
